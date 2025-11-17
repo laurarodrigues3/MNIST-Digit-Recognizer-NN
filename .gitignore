@@ -1,0 +1,30 @@
+# Build output
+/target/
+/out/
+
+# Compiled classes & temp files
+*.class
+*.log
+*.tmp
+*.swp
+*.swo
+*.bak
+
+# IDE/project files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# OS-specific clutter
+.DS_Store
+Thumbs.db
+
+# Trained models and local artifacts
+/trainedNeuralNetwork.json
+src/main/resources/models/*.json
+
+
+
