@@ -61,8 +61,7 @@ The project uses the following external libraries (managed by Maven):
 
 1. **Clone the repository:**
    ```bash
-   git clone <repository-url>
-   cd neural_network_MNIST
+   git clone https://github.com/laurarodrigues3/java-neural-network-mnist.git
    ```
 
 2. **Build the project using Maven:**
@@ -249,10 +248,6 @@ Potential enhancements:
 - Batch training support
 - Data augmentation
 - Visualization tools for training progress
-
-## Author
-
-**Laura Rodrigues**
 
 ---
 
